@@ -25,7 +25,6 @@ Task5/
 │   └── evaluator.py        # 评估与可视化
 ├── data/                   # 数据缓存目录（已忽略）
 ├── results/                # 结果图表目录（已忽略）
-├── docs/                   # 实验报告目录（已忽略）
 ├── requirements.txt        # Python 依赖
 ├── README.md              # 项目说明
 └── .gitignore             # Git 忽略配置
@@ -195,10 +194,6 @@ RMSE: LSTM 更优 (14.1632)
 - `results/<ticker>_prediction_comparison.png` - 预测结果对比图（含历史价格、ARIMA、LSTM、真实值）
 - `results/<ticker>_metrics_comparison.png` - 模型性能指标对比图（MAE/RMSE）
 
-### 3. 实验报告
-
-- `docs/实验报告.md` - 详细的实验分析报告（已加入 .gitignore）
-
 ## 模型说明
 
 ### ARIMA 模型
@@ -301,9 +296,6 @@ pm.auto_arima(
 ### Q: 为什么 ARIMA 预测值几乎不变？
 A: ARIMA(1,1,0) 是简单的一阶自回归模型，多步预测会快速收敛到均值。这是正常现象，说明模型认为价格接近随机游走。
 
-### Q: 如何查看详细的实验分析？
-A: 查看 `docs/实验报告.md` 文件（需本地查看，该目录已加入 .gitignore）
-
 ## 实验结果摘要
 
 以贵州茅台（600519.SS）为例：
@@ -317,7 +309,3 @@ A: 查看 `docs/实验报告.md` 文件（需本地查看，该目录已加入 .
 - ARIMA 在 MAE 上略优（平均误差小）
 - LSTM 在 RMSE 上略优（极端误差少）
 - 两者结合使用效果更佳
-
-## License
-
-MIT License
